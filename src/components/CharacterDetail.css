@@ -1,0 +1,54 @@
+.character-detail {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    max-height: 90vh;
+    grid-gap: 20px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    margin: 60px;
+  }
+  
+  .character-image {
+    max-height: 90vh;
+    object-fit: cover;
+  }
+  
+  .character-detail h1 {
+    font-family: 'galaxylite';
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+  .character-detail h3 {
+    display: inline;
+    font-family: 'galaxylite';
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+  }
+  
+  .character-detail p {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+  }
+  
+  .text-column {
+    display: flex;
+    flex-direction: column;
+    padding-top: 15px;
+    gap: 20px;
+    overflow: auto;
+  }
+  
+  .character-detail .title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px 0 0;
+  }
+  
+  .character-detail .character-image {
+    border-radius: 15px;
+    max-height: 90vh;
+    object-fit: cover;
+  }
+  

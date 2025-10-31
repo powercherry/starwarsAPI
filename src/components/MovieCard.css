@@ -1,0 +1,29 @@
+.movie-card {
+  background-color: #F1F4F6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.movie-card:hover {
+  border: 1px solid black;
+  transform: scale(1.05);
+}
+.movie-card img {
+  width: 100%;
+  height: auto;
+}
+.movie-card a {
+  text-decoration: none;
+}
+.movie-card h3 {
+  font-family:'galaxylite';;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #222222;
+  padding: 15px;
+
+}
